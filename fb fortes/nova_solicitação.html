@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Nova Solicitação de Horas Extras</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+    }
+    .container {
+      max-width: 600px;
+      background: #fff;
+      padding: 30px;
+      margin: auto;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #333;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+    .notice {
+      background: #fff3cd;
+      color: #856404;
+      padding: 10px;
+      border-radius: 4px;
+      margin-bottom: 20px;
+    }
+    .buttons {
+      margin-top: 20px;
+      display: flex;
+      justify-content: space-between;
+    }
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .save {
+      background-color: #6c757d;
+      color: white;
+    }
+    .submit {
+      background-color: #007bff;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Nova Solicitação de Horas Extras</h2>
+    <div class="notice">
+      🟨 Solicitações devem ser enviadas até às 13:00 do dia anterior. Sextas até 14:00 para segunda-feira.
+    </div>
+    <form>
+      <label for="obra">Obra *</label>
+      <select id="obra" name="obra">
+        <option value="">Selecione a obra</option>
+        <option value="obra1">Obra 1</option>
+        <option value="obra2">Obra 2</option>
+      </select>
+
+      <label for="data">Data *</label>
+      <input type="date" id="data" name="data">
+
+      <label for="inicio">Hora Início *</label>
+      <input type="time" id="inicio" name="inicio">
+
+      <label for="fim">Hora Fim *</label>
+      <input type="time" id="fim" name="fim">
+
+      <label for="urgencia">Nível de Urgência *</label>
+      <select id="urgencia" name="urgencia">
+        <option value="media">Média - Prazo moderado</option>
+        <option value="alta">Alta - Prazo curto</option>
+        <option value="baixa">Baixa - Sem urgência</option>
+      </select>
+
+      <label for="justificativa">Justificativa *</label>
+      <textarea id="justificativa" name="justificativa" rows="4" placeholder="Descreva o motivo da necessidade de horas extras..."></textarea>
+
+      <label for="anexos">Anexos (até 5 arquivos)</label>
+      <input type="file" id="anexos" name="anexos" multiple>
+
+      <div class="buttons">
+        <button type="button" class="save">Salvar rascunho</button>
+        <button type="submit" class="submit">Enviar</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
